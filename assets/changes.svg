@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img">
+<title>FY2025 growth. Microsoft grew across all three measures. Tesla declined in each.</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}.serif{font-family:Georgia,'Times New Roman',serif}</style>
+<rect x="0" y="0" width="1200" height="350" rx="0" fill="#0A152A"/><text x="44" y="51" font-size="27" fill="#F5F8FF" font-weight="700" text-anchor="start" class="" letter-spacing="0">FY2025 growth against FY2024</text>
+<text x="385" y="105" font-size="22" fill="#ADC0D9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">Revenue</text>
+<path d="M385 130 L385 312" fill="none" stroke="#8293A9" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="165" font-size="24" fill="#F5F8FF" font-weight="700" text-anchor="start" class="" letter-spacing="0">Apple</text>
+<rect x="385" y="150" width="16.06377945708187" height="16" rx="3" fill="#68FAD2"/><text x="412.06377945708186" y="164" font-size="20" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">+6.4%</text>
+<text x="44" y="231" font-size="24" fill="#F5F8FF" font-weight="700" text-anchor="start" class="" letter-spacing="0">Microsoft</text>
+<rect x="385" y="216" width="37.33039058101678" height="16" rx="3" fill="#68FAD2"/><text x="433.3303905810168" y="230" font-size="20" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">+14.9%</text>
+<text x="44" y="297" font-size="24" fill="#F5F8FF" font-weight="700" text-anchor="start" class="" letter-spacing="0">Tesla</text>
+<rect x="377.6732521240659" y="282" width="7.326747875934069" height="16" rx="3" fill="#FFB491"/><text x="397" y="296" font-size="20" fill="#FFB491" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">-2.9%</text>
+<text x="688" y="105" font-size="22" fill="#ADC0D9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">Net income</text>
+<path d="M688 130 L688 312" fill="none" stroke="#8293A9" stroke-width="1" stroke-dasharray="none"/>
+<rect x="688" y="150" width="48.7379448664334" height="16" rx="3" fill="#68FAD2"/><text x="747.7379448664334" y="164" font-size="20" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">+19.5%</text>
+<rect x="688" y="216" width="38.84905146591633" height="16" rx="3" fill="#68FAD2"/><text x="737.8490514659163" y="230" font-size="20" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">+15.5%</text>
+<rect x="572.7336781769886" y="282" width="115.26632182301134" height="16" rx="3" fill="#FFB491"/><text x="700" y="296" font-size="20" fill="#FFB491" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">-46.1%</text>
+<text x="991" y="105" font-size="22" fill="#ADC0D9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">Operating cash</text>
+<path d="M991 130 L991 312" fill="none" stroke="#8293A9" stroke-width="1" stroke-dasharray="none"/>
+<rect x="976.6833595480914" y="150" width="14.316640451908613" height="16" rx="3" fill="#FFB491"/><text x="1003" y="164" font-size="20" fill="#FFB491" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">-5.7%</text>
+<rect x="991" y="216" width="37.14529135877448" height="16" rx="3" fill="#68FAD2"/><text x="1039.1452913587746" y="230" font-size="20" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">+14.9%</text>
+<rect x="988.0515311934598" y="282" width="2.948468806540233" height="16" rx="3" fill="#FFB491"/><text x="1003" y="296" font-size="20" fill="#FFB491" font-weight="700" text-anchor="start" class="mono" letter-spacing="0">-1.2%</text>
+
+</svg>

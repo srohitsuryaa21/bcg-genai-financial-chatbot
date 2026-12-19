@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img">
+<title>Ask the 10-K. Apple earnings and operating cash flow converged in FY2025.</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}.serif{font-family:Georgia,'Times New Roman',serif}</style>
+<rect x="0" y="0" width="1200" height="410" rx="0" fill="#0A152A"/><text x="55" y="58" font-size="18" fill="#68FAD2" font-weight="700" text-anchor="start" class="mono" letter-spacing="2">GFC   /   FINANCIAL CHATBOT</text>
+<text x="52" y="162" font-size="82" fill="#F5F8FF" font-weight="700" text-anchor="start" class="" letter-spacing="-3">Ask the 10-K</text>
+<text x="55" y="226" font-size="30" fill="#F5F8FF" font-weight="400" text-anchor="start" class="" letter-spacing="0">How did Apple’s earnings rise</text>
+<text x="55" y="265" font-size="30" fill="#F5F8FF" font-weight="400" text-anchor="start" class="" letter-spacing="0">while operating cash fell?</text>
+<path d="M55 326 L540 326" fill="none" stroke="#36455F" stroke-width="1" stroke-dasharray="none"/>
+<text x="55" y="366" font-size="17" fill="#ADC0D9" font-weight="400" text-anchor="start" class="mono" letter-spacing="0">09 FILINGS   /   FY2023–25   /   PYTHON</text>
+<path d="M600 38 L600 370" fill="none" stroke="#344564" stroke-width="1" stroke-dasharray="none"/>
+<text x="658" y="58" font-size="18" fill="#ADC0D9" font-weight="700" text-anchor="start" class="mono" letter-spacing="1">APPLE    /    USD BILLIONS</text>
+<path d="M661 110 L1142 110" fill="none" stroke="#253953" stroke-width="1" stroke-dasharray="4 6"/>
+<path d="M661 170 L1142 170" fill="none" stroke="#253953" stroke-width="1" stroke-dasharray="4 6"/>
+<path d="M661 230 L1142 230" fill="none" stroke="#253953" stroke-width="1" stroke-dasharray="4 6"/>
+<path d="M661 290 L1142 290" fill="none" stroke="#253953" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="806" y="108" font-size="19" fill="#FFB491" font-weight="700" text-anchor="start" class="" letter-spacing="0">Operating cash flow</text>
+<text x="835" y="278" font-size="19" fill="#68FAD2" font-weight="700" text-anchor="start" class="" letter-spacing="0">Net income</text>
+<path d="M707 122.4 L1090 170.5" fill="none" stroke="#FFB491" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="707" cy="122.4" r="5" fill="#FFB491"/><text x="707" y="109.4" font-size="21" fill="#FFB491" font-weight="700" text-anchor="middle" class="mono" letter-spacing="0">$118.25</text>
+<circle cx="1090" cy="170.5" r="5" fill="#FFB491"/><text x="1090" y="204.5" font-size="21" fill="#FFB491" font-weight="700" text-anchor="middle" class="mono" letter-spacing="0">$111.48</text>
+<path d="M707 296.5 L1090 166.7" fill="none" stroke="#68FAD2" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="707" cy="296.5" r="5" fill="#68FAD2"/><text x="707" y="325.5" font-size="21" fill="#68FAD2" font-weight="700" text-anchor="middle" class="mono" letter-spacing="0">$93.74</text>
+<circle cx="1090" cy="166.7" r="5" fill="#68FAD2"/><text x="1090" y="144.7" font-size="21" fill="#68FAD2" font-weight="700" text-anchor="middle" class="mono" letter-spacing="0">$112.01</text>
+<text x="707" y="363" font-size="18" fill="#ADC0D9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">FY2024</text>
+<text x="1090" y="363" font-size="18" fill="#ADC0D9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">FY2025</text>
+
+</svg>

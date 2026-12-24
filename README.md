@@ -2,6 +2,8 @@
 
 # GFC financial chatbot
 
+**[Try the live demo](https://srohitsuryaa21.github.io/bcg-genai-financial-chatbot/)**
+
 [![Checks](https://github.com/srohitsuryaa21/bcg-genai-financial-chatbot/actions/workflows/checks.yml/badge.svg)](https://github.com/srohitsuryaa21/bcg-genai-financial-chatbot/actions/workflows/checks.yml) &nbsp; **Python 3.10+** &nbsp; / &nbsp; Standard library only &nbsp; / &nbsp; FY2023–FY2025
 
 **Apple earned $18.27 billion more in FY2025, yet generated $6.77 billion less cash from operations.** A useful financial assistant should make that difference easy to spot. Ask about one measure, switch to another and follow the answer back to the original SEC filings.

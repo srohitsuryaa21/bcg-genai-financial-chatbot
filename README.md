@@ -1,5 +1,7 @@
 ![Ask the 10-K. Apple's operating cash flow fell from $118.25B to $111.48B as net income rose from $93.74B to $112.01B.](assets/cover.svg)
 
+<img src="demo/logo.svg" width="76" height="76" alt="">
+
 # GFC financial chatbot
 
 **[Try the live demo](https://srohitsuryaa21.github.io/bcg-genai-financial-chatbot/)**
